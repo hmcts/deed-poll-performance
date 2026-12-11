@@ -1,0 +1,6 @@
+.gradle/
+build/
+.idea/
+*.iml
+# Credentials for a deployed environment's test users never belong in the repository.
+src/gatling/resources/data/*.local.csv

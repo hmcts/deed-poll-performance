@@ -1,0 +1,19 @@
+plugins {
+    id 'scala'
+    id 'io.gatling.gradle' version '3.16.1'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+// The plugin brings Gatling and Scala 2.13 itself; nothing else is needed to compile the simulations.
+gatling {
+    // Environment variables are passed through as-is; see README for the ones the simulations read.
+}
